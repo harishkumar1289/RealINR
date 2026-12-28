@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
+  "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
   "schedule": "daily",
   "summary": {
     "sources_checked": 7,
     "sources_unavailable": [
       "payoneer_india",
+      "paypal_india",
       "cbic_tax_information"
     ],
     "source_changes_detected": [
       "wise_india_receive",
       "wise_india_business",
-      "paypal_india",
+      "skydo",
       "gst_council"
     ],
     "manual_review_required": true
@@ -26,10 +27,10 @@
       "kind": "provider",
       "url": "https://wise.com/in/pricing/receive",
       "status": "reachable",
-      "http_content_sha256": "19448346af3249c511eb24c9fcfbc66d6ea5e695af04b791a92ebd24c9443424",
+      "http_content_sha256": "65fb1642c3bfdbba4b9365c3f7cdc77c329f95085fd72cea57f7fa8d769f12da",
       "changed_since_previous_check": true,
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
-      "last_successful_check_utc": "2026-12-27T10:43:15.700508+00:00",
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
+      "last_successful_check_utc": "2026-12-28T12:27:30.057305+00:00",
       "change_action": "review_required",
       "page_excerpt": "Wise Account Fees for Receiving & Adding Money Personal Wise Account The international account for sending, spending and converting money like a local. Explore Features Send money Send large amounts Get a Wise Travel card Pricing Personal pricing Business Wise Business The only account your start-up or scale-up needs to thrive internationally. Explore Features Receive money Manage team finances Connect accounting software Resources Contact sales Pricing Business pricing Platform Wise Platform Wh"
     },
@@ -37,10 +38,10 @@
       "kind": "provider",
       "url": "https://wise.com/in/pricing/business/",
       "status": "reachable",
-      "http_content_sha256": "15b38b9547a0b6ce82a2982d7d8ed3a00f73cb31e77b5f8bd2c89d985f39da03",
+      "http_content_sha256": "edc990911a325335aefc3b762f766e32c7ea196e9fd76041a6b50549bfd671dd",
       "changed_since_previous_check": true,
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
-      "last_successful_check_utc": "2026-12-27T10:43:15.700508+00:00",
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
+      "last_successful_check_utc": "2026-12-28T12:27:30.057305+00:00",
       "change_action": "review_required",
       "page_excerpt": "Wise Business Fees & Pricing: Only Pay for What You Use Personal Wise Account The international account for sending, spending and converting money like a local. Explore Features Send money Send large amounts Get a Wise Travel card Pricing Personal pricing Business Wise Business The only account your start-up or scale-up needs to thrive internationally. Explore Features Receive money Manage team finances Connect accounting software Resources Contact sales Pricing Business pricing Platform Wise Pl"
     },
@@ -48,18 +49,18 @@
       "kind": "provider",
       "url": "https://www.skydo.com/pricing",
       "status": "reachable",
-      "http_content_sha256": "4f1fb1b4797d82d16f64081679fa5c05c347f656b268cf39deb5ac099a170cb7",
-      "changed_since_previous_check": false,
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
-      "last_successful_check_utc": "2026-12-27T10:43:15.700508+00:00",
-      "change_action": "no_change_detected",
+      "http_content_sha256": "b2ccd5367564d75980b1b23b144a4937c9f3b55dd4bfb6bfa3ba7b8da0a84ec0",
+      "changed_since_previous_check": true,
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
+      "last_successful_check_utc": "2026-12-28T12:27:30.057305+00:00",
+      "change_action": "review_required",
       "page_excerpt": "Skydo Pricing and Fees: Flat $19, Zero FX Markup Log In Get Started Skydo / Pricing Skydo Pricing for International Business Payments With Skydo, you pay a flat fee based on the amount you receive, while your payment is converted at the live exchange rate with zero FX markup. Create your Skydo account Client pays USD ​ 0% markup 1 USD = 95.7300 INR Estimated exchange rate You keep with Skydo ₹4,75,374.12 Payment amount slider $ 500 $ 5K $ 500K $ 5M BANK ₹4,66,951.79 1.8 % lower ₹4,40,151.67 7.4 "
     },
     "payoneer_india": {
       "kind": "provider",
       "url": "https://www.payoneer.com/en-in/about/pricing/",
       "status": "unavailable",
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
       "last_successful_check_utc": null,
       "http_content_sha256": null,
       "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -68,19 +69,18 @@
     "paypal_india": {
       "kind": "provider",
       "url": "https://www.paypal.com/in/business/paypal-business-fees",
-      "status": "reachable",
-      "http_content_sha256": "8b61a4ae7e91007a80d264f70904741e337ac6f8fa0862ad32ed95a564b90abd",
-      "changed_since_previous_check": true,
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
+      "status": "unavailable",
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
       "last_successful_check_utc": "2026-12-27T10:43:15.700508+00:00",
-      "change_action": "review_required",
-      "page_excerpt": "PayPal Fees for Sellers | PayPal IN Explore what PayPal offers in your location. Switch to the United States site. PayPal logo Personal PayPal for You Explore PayPal Paying with PayPal Send & Request payments Pay securely Get the App Business PayPal Open The platform for all business Accept Payments Online Checkout Invoicing Payment Links Risk & Operations Make Payments Reporting Tools Get Started Fees Business Resource Center Partners Become a Partner Partner Directory Useful Info Resources Kno"
+      "http_content_sha256": "8b61a4ae7e91007a80d264f70904741e337ac6f8fa0862ad32ed95a564b90abd",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "change_action": "retry_required"
     },
     "cbic_tax_information": {
       "kind": "gst",
       "url": "https://taxinformation.cbic.gov.in/",
       "status": "unavailable",
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
       "last_successful_check_utc": null,
       "http_content_sha256": null,
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
@@ -90,10 +90,10 @@
       "kind": "gst",
       "url": "https://gstcouncil.gov.in/",
       "status": "reachable",
-      "http_content_sha256": "46599f4bc590a18fbb5a4d5090ec0c1961e79b1bbda736d9824b3dfebf2fc6d8",
+      "http_content_sha256": "d086afdbc35f58a41356750c9a978c6c9723cd0ff3b0f72d40671c7bd8a4e670",
       "changed_since_previous_check": true,
-      "checked_at_utc": "2026-12-27T10:43:15.700508+00:00",
-      "last_successful_check_utc": "2026-12-27T10:43:15.700508+00:00",
+      "checked_at_utc": "2026-12-28T12:27:30.057305+00:00",
+      "last_successful_check_utc": "2026-12-28T12:27:30.057305+00:00",
       "change_action": "review_required",
       "page_excerpt": "Home page | Goods & Services Tax Council --> Skip to main content --> Skip to Main Content RTI FAQs भारत सरकार | Government of India Screen Reader T T T+ T T - --> --> English Hindi Language English हिंदी --> Light Theme Dark Theme माल और सेवा कर परिषद Goods & Se₹vices Tax Council Home GST Council About the Council 101st Constitutional Amendment Act, 2016 (Format: pdf, Size: 927 KB) GST Council Members GST Council Meetings Secretariat Who we are Contact Directory Organisational Structure Recruit"
     }
